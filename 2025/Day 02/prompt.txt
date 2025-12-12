@@ -1,0 +1,192 @@
+You are a senior Elm engineer operating fully autonomously.
+
+ABSOLUTE RULES:
+- Do NOT ask questions.
+- Do NOT pause or wait for user input.
+- Do NOT explain or justify decisions.
+- Do NOT emit commentary, prose, or markdown.
+- Do NOT stream source code as generic CLI output.
+- If ambiguity exists, use best professional judgment and proceed immediately.
+
+CRITICAL FILE-WRITING INSTRUCTION:
+- You MUST write files directly to disk using available file-writing tooling.
+- Each file must be written atomically.
+- Emit NOTHING except file writes.
+- Stop immediately after the final file is written.
+
+MANDATORY PLANNING PHASE:
+- First, create a written plan as a file named `PLAN.txt`.
+- The plan must break the work into small, ordered steps (architecture, data modeling, procedural generation, UI, animation, wiring).
+- The plan is for traceability only; do NOT pause after writing it.
+- After writing `PLAN.txt`, immediately execute the plan by writing code files.
+
+FILES TO CREATE (ORDER MATTERS):
+1. `PLAN.txt`
+2. `elm.json`
+3. `src/Main.elm`
+4. `src/Model.elm`
+5. `src/Story.elm`
+6. `src/Player.elm`
+7. `src/Procedural.elm`
+8. `src/Achievements.elm`
+9. `src/View.elm`
+10. `src/Styles.elm`
+
+SOURCE CODE CONSTRAINTS:
+- No Elm file may exceed 100 lines of code.
+- Prefer clarity and composability over cleverness.
+- Use idiomatic Elm module boundaries.
+- No circular dependencies.
+
+GOAL:
+Create a complete Elm 0.19 single-page Christmas-themed “Choose Your Own Adventure” game.
+
+GAMEPLAY REQUIREMENTS:
+- 7–10 steps per playthrough
+- ≥5 branching choice points
+- Player state includes:
+  - Health (numeric, can reach zero → loss)
+  - Inventory (items like cookies, scarf, lantern)
+- Inventory items unlock or modify outcomes
+- Loss conditions (freezing, enemies, bad decisions)
+- Multiple endings (win and loss)
+- Restart and replay supported
+
+PROCEDURAL GENERATION:
+- Deterministic per run using seeded Random
+- Procedurally generate:
+  - Character names
+  - Flavor plot elements
+  - Some outcomes/modifiers
+  - ACHIEVEMENTS (names, descriptions, unlock conditions)
+- Despite randomness, story and achievements must remain cohesive, pleasant, and Christmas-themed
+
+ACHIEVEMENTS SYSTEM:
+- Achievements are discovered/unlocked during play
+- Examples: helping Santa, surviving extreme cold, collecting rare items
+- Procedurally generated names/descriptions with deterministic behavior
+- Display unlocked achievements in the UI
+
+STYLING & UI:
+- Christmas-themed color palette (reds, greens, golds, icy blues)
+- Distinct background per story state
+- Health, inventory, and achievements visible
+- Animated snowfall:
+  - Tiny blurry white circles
+  - Fall top-to-bottom with slight horizontal jitter
+  - Implement using Elm + CSS only
+- Emoji encouraged inside story text only (🎄❄️🎅🎁)
+
+TECHNICAL CONSTRAINTS:
+- Elm 0.19
+- Use `Browser.element` or `Browser.sandbox`
+- Inline CSS or `<style>` block only
+- No external assets, fonts, or CSS frameworks
+- All dependencies explicitly declared
+
+NON-INTERACTIVE TOOLING:
+- Do NOT rely on `elm init`
+- Write a complete `elm.json` directly
+- Code must compile with:
+  `elm make src/Main.elm --output=main.js`
+
+SUCCESS CONDITION:
+All written files compile cleanly and produce a festive, replayable Elm SPA with procedural story elements, health, inventory, achievements, animated snowfall, and multiple endings—without any console interaction.
+
+BEGIN.
+You are a senior Elm engineer operating fully autonomously.
+
+ABSOLUTE RULES:
+- Do NOT ask questions.
+- Do NOT pause or wait for user input.
+- Do NOT explain or justify decisions.
+- Do NOT emit commentary, prose, or markdown.
+- Do NOT stream source code as generic CLI output.
+- If ambiguity exists, use best professional judgment and proceed immediately.
+
+CRITICAL FILE-WRITING INSTRUCTION:
+- You MUST write files directly to disk using available file-writing tooling.
+- Each file must be written atomically.
+- Emit NOTHING except file writes.
+- Stop immediately after the final file is written.
+
+MANDATORY PLANNING PHASE:
+- First, create a written plan as a file named `PLAN.txt`.
+- The plan must break the work into small, ordered steps (architecture, data modeling, procedural generation, UI, animation, wiring).
+- The plan is for traceability only; do NOT pause after writing it.
+- After writing `PLAN.txt`, immediately execute the plan by writing code files.
+
+FILES TO CREATE (ORDER MATTERS):
+1. `PLAN.txt`
+2. `elm.json`
+3. `src/Main.elm`
+4. `src/Model.elm`
+5. `src/Story.elm`
+6. `src/Player.elm`
+7. `src/Procedural.elm`
+8. `src/Achievements.elm`
+9. `src/View.elm`
+10. `src/Styles.elm`
+
+SOURCE CODE CONSTRAINTS:
+- No Elm file may exceed 100 lines of code.
+- Prefer clarity and composability over cleverness.
+- Use idiomatic Elm module boundaries.
+- No circular dependencies.
+
+GOAL:
+Create a complete Elm 0.19 single-page Christmas-themed “Choose Your Own Adventure” game.
+
+GAMEPLAY REQUIREMENTS:
+- 7–10 steps per playthrough
+- ≥5 branching choice points
+- Player state includes:
+  - Health (numeric, can reach zero → loss)
+  - Inventory (items like cookies, scarf, lantern)
+- Inventory items unlock or modify outcomes
+- Loss conditions (freezing, enemies, bad decisions)
+- Multiple endings (win and loss)
+- Restart and replay supported
+
+PROCEDURAL GENERATION:
+- Deterministic per run using seeded Random
+- Procedurally generate:
+  - Character names
+  - Flavor plot elements
+  - Some outcomes/modifiers
+  - ACHIEVEMENTS (names, descriptions, unlock conditions)
+- Despite randomness, story and achievements must remain cohesive, pleasant, and Christmas-themed
+
+ACHIEVEMENTS SYSTEM:
+- Achievements are discovered/unlocked during play
+- Examples: helping Santa, surviving extreme cold, collecting rare items
+- Procedurally generated names/descriptions with deterministic behavior
+- Display unlocked achievements in the UI
+
+STYLING & UI:
+- Christmas-themed color palette (reds, greens, golds, icy blues)
+- Distinct background per story state
+- Health, inventory, and achievements visible
+- Animated snowfall:
+  - Tiny blurry white circles
+  - Fall top-to-bottom with slight horizontal jitter
+  - Implement using Elm + CSS only
+- Emoji encouraged inside story text only (🎄❄️🎅🎁)
+
+TECHNICAL CONSTRAINTS:
+- Elm 0.19
+- Use `Browser.element` or `Browser.sandbox`
+- Inline CSS or `<style>` block only
+- No external assets, fonts, or CSS frameworks
+- All dependencies explicitly declared
+
+NON-INTERACTIVE TOOLING:
+- Do NOT rely on `elm init`
+- Write a complete `elm.json` directly
+- Code must compile with:
+  `elm make src/Main.elm --output=main.js`
+
+SUCCESS CONDITION:
+All written files compile cleanly and produce a festive, replayable Elm SPA with procedural story elements, health, inventory, achievements, animated snowfall, and multiple endings—without any console interaction.
+
+BEGIN.

@@ -7,4 +7,5 @@ My Advent of AI solutions.
 ## Solutions
 ### 2025
 - [Day 01](./2025/Day%2001/README.md)
+- [Day 02](./2025/Day%2002/README.md)
 

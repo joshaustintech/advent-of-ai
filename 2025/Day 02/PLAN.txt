@@ -1,0 +1,64 @@
+PLAN: Christmas Quest - Choose Your Own Adventure
+
+ARCHITECTURE:
+1. Modular design with clear separation of concerns
+2. Main.elm - entry point, wiring, update logic
+3. Model.elm - core data types and state
+4. Story.elm - story nodes, choices, narrative content
+5. Player.elm - player state management (health, inventory)
+6. Procedural.elm - seeded random generation for names, flavor, achievements
+7. Achievements.elm - achievement definitions and unlock logic
+8. View.elm - HTML rendering orchestration
+9. Styles.elm - CSS generation and theming
+
+DATA MODELING:
+- StoryNode: enumeration of story states
+- Choice: represents player decisions with outcomes
+- PlayerState: health, inventory, unlocked achievements
+- Achievement: id, name, description, unlock condition
+- Model: current node, player state, procedural seed values
+
+PROCEDURAL GENERATION:
+- Use Random.Seed to generate companion name, villain name
+- Generate 3-5 achievements with Christmas-themed names/descriptions
+- Seed established at init, deterministic throughout session
+
+STORY FLOW:
+- Start → Village/Forest → Cave/Lake/Mountain → Workshop → Tower → Finale
+- 5+ branching points with inventory gating
+- Win: retrieve Star Crystal with sufficient health
+- Loss: health ≤ 0 triggers frozen/defeated ending
+
+INVENTORY MECHANICS:
+- Cookies: offering to spirits/Santa
+- Warm Cloak: protect from cold
+- Lantern: reveal secrets
+- Frost Gem, Blessed Sword, Magic Amulet: combat/puzzle solutions
+
+ACHIEVEMENTS:
+- "Cookie Giver" - share cookies
+- "Frost Walker" - cross frozen lake
+- "Brave Soul" - defeat ice guardian
+- Names/descriptions procedurally flavored
+
+UI STRUCTURE:
+- Header: title, health bar, inventory display
+- Content: story text, choices as buttons
+- Footer: achievements display
+- Background: gradient per story node
+
+ANIMATION:
+- 20-25 snowflake divs with CSS keyframes
+- Randomized horizontal drift in fall animation
+
+IMPLEMENTATION ORDER:
+1. Write PLAN.txt (this file)
+2. Write elm.json with dependencies
+3. Write Model.elm (types)
+4. Write Player.elm (state management)
+5. Write Procedural.elm (random generation)
+6. Write Achievements.elm (achievement system)
+7. Write Story.elm (narrative content)
+8. Write Styles.elm (CSS generation)
+9. Write View.elm (rendering)
+10. Write Main.elm (orchestration)
